@@ -128,7 +128,23 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include<stdio.h>
+
+int main()
+{
+    int number = 15;
+    int i;
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", number, i, number * i);
+    }
+
+    return 0;
+}
 # Output:
+<img width="1812" height="642" alt="Screenshot 2026-12-12 092237" src="https://github.com/user-attachments/assets/c1f0b62b-3e00-4a10-aec2-0938f43c786c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
