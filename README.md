@@ -187,7 +187,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include<stdio.h>
+
+int main()
+{
+    int n, i = 2, f = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    while (i <= n - 1)
+    {
+        if (n % i == 0)
+        {
+            f = 1;
+            break;
+        }
+        i++;
+    }
+
+    if (f == 0)
+        printf("%d is a prime number\n", n);
+    else
+        printf("%d is not a prime number\n", n);
+
+    return 0;
+}
 # Output:
+<img width="1867" height="735" alt="Screenshot 2026-12-13 101238" src="https://github.com/user-attachments/assets/d35a62be-f146-40c5-94a8-12a1ead2aed9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
