@@ -263,7 +263,49 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include<stdio.h>
+
+int main()
+{
+    int i, j, n, k;
+
+    printf("Enter the value of n: ");
+    scanf("%d", &n);
+
+    i = 1;
+    while (i <= n)
+    {
+        /* Step 6.1: left part */
+        for (j = i; j <= n; j++)
+        {
+            if (i == 1 || j == i)
+                printf("%d", j);
+            else
+                printf(" ");
+        }
+
+        /* Step 6.2: j is now n+1, so k starts at n-1 */
+        k = j - 2;
+
+        /* Step 6.3 and 6.4: right part, k decreases on every pass */
+        for (j = 1; j <= i - 1; j++)
+        {
+            if (i == n || j == i - 1)
+                printf("%d", k);
+            else
+                printf(" ");
+            k--;
+        }
+
+        printf("\n");   /* Step 6.5 */
+        i++;
+    }
+
+    return 0;
+}
 # Output:
+<img width="1872" height="677" alt="Screenshot 2026-12-13 101540" src="https://github.com/user-attachments/assets/36cb5577-b242-44c4-a052-b8ce325b95f0" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -316,6 +358,35 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+# Program:
+#include<stdio.h>
+
+int main()
+{
+    int i, j;
+
+    printf("0\n");              /* Step 4: first line */
+
+    i = 7;
+    while (i >= 1)
+    {
+        for (j = i; j <= 7; j++)    /* increasing part */
+            printf(" %d ", j);
+
+        printf(" 0 ");              /* centre */
+
+        for (j = 7; j >= i; j--)    /* decreasing part */
+            printf(" %d ", j);
+
+        printf("\n");
+        i--;
+    }
+
+    return 0;
+}
+# Output:
+ <img width="1896" height="761" alt="Screenshot 2026-12-13 101942" src="https://github.com/user-attachments/assets/74b7dd46-31a8-4e38-bb55-6d43f55056cd" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
